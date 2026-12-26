@@ -1,7 +1,8 @@
+
 <h1 align="center">Emine Yılmaz Elen 🦉</h1>
 
 <h3 align="center">
-Machine Learning Researcher | Software Developer | Web UI Designer
+Machine Learning | Biomedical Signal Processing | Software Development | Web UI Design
 </h3>
 
 <p align="center">
@@ -10,6 +11,9 @@ Bandırma Onyedi Eylül University, Türkiye
 </p>
 
 <p align="center">
+  <a href="https://scholar.google.com/citations?user=fjHR_KQAAAAJ">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white">
+  </a>
   <a href="https://orcid.org/0009-0001-8980-4835">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white">
   </a>
@@ -17,6 +21,8 @@ Bandırma Onyedi Eylül University, Türkiye
     <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white">
   </a>
 </p>
+
+---
 
 ---
 
